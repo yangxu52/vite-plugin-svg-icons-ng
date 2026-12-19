@@ -32,10 +32,10 @@ export default defineConfig({
           },
         },
         test: {
-          name: 'browser',
+          name: 'e2e',
           globals: true,
           environment: 'node',
-          include: ['test/browser/**/*.test.ts'],
+          include: ['test/e2e/**/*.test.ts'],
           testTimeout: 30000,
           hookTimeout: 30000,
         },

@@ -10,13 +10,13 @@ allowBuilds:
 catalog:
   '@types/node': ^24.19.0
   '@vitejs/plugin-vue': ^5.2.4
-  '@vitest/coverage-v8': ^5.0.2
-  'playwright': ^1.63.0
-  'tsdown': ^0.23.0
+  '@vitest/coverage-v8': ^5.1.2
+  'playwright': ^1.66.1
+  'tsdown': ^0.23.10
   'typescript': ~5.9.3
-  'vite': ^6.4.3
-  'vitest': ^5.0.2
-  'vue': ^3.5.43
+  'vite': ^6.4.6
+  'vitest': ^5.1.2
+  'vue': ^3.5.48
   'vue-tsc': ^3.3.11
 
 overrides:

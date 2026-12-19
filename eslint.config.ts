@@ -2,7 +2,7 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 import globals from 'globals'
 import pluginJs from '@eslint/js'
 import tsEslint from 'typescript-eslint'
-import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended'
+import skipFormatting from 'eslint-config-prettier/flat'
 
 export default defineConfig([
   {
@@ -15,10 +15,10 @@ export default defineConfig([
       },
     },
   },
-  globalIgnores(['**/dist', '**/node_modules', 'docs/.vitepress/cache/**']),
+  globalIgnores(['**/dist/**', '**/coverage/**', '**/node_modules/**', 'docs/.vitepress/cache/**']),
   pluginJs.configs.recommended,
   tsEslint.configs.recommended,
-  eslintPluginPrettierRecommended,
+  skipFormatting,
   {
     rules: {
       'no-console': 'warn',

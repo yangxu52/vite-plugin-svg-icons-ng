@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.3](https://github.com/yangxu52/vite-plugin-svg-icons-ng/compare/svg-icon-baker@2.1.2...svg-icon-baker@2.1.3) (2026-12-19)
+
+### Miscellaneous Chores
+
+- optimize the script specific ([747d8bc](https://github.com/yangxu52/vite-plugin-svg-icons-ng/commit/747d8bc286534d5886005539d4a8896a454a1ea3))
+- update runtime dependencies ([a172807](https://github.com/yangxu52/vite-plugin-svg-icons-ng/commit/a1728075bea97fd31912d3d40dcecb12ec94f675))
+
 ## [2.1.2](https://github.com/yangxu52/vite-plugin-svg-icons-ng/compare/svg-icon-baker@2.1.1...svg-icon-baker@2.1.2) (2026-09-28)
 
 ### Miscellaneous Chores

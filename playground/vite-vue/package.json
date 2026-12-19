@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "vue-tsc -b",
-    "clean": "rimraf dist node_modules/.tmp"
+    "clean:dist": "rimraf dist node_modules/.tmp"
   },
   "dependencies": {
     "vue": "catalog:"

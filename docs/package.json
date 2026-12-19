@@ -6,7 +6,7 @@
     "dev": "vitepress",
     "build": "vitepress build",
     "preview": "vitepress preview",
-    "clean": "rimraf .vitepress/dist"
+    "clean:dist": "rimraf .vitepress/dist"
   },
   "devDependencies": {
     "vitepress": "^1.6.4",

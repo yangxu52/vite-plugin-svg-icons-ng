@@ -33,13 +33,12 @@
   "scripts": {
     "dev": "tsdown --watch",
     "build": "tsdown",
-    "test": "pnpm run test:unit",
+    "test": "pnpm run test:unit && pnpm run test:e2e",
     "test:unit": "vitest run --project unit",
-    "test:browser": "vitest run --project browser",
-    "test:all": "pnpm run test:unit && pnpm run test:browser",
-    "coverage": "vitest run --project unit --coverage",
+    "test:e2e": "vitest run --project e2e",
+    "test:coverage": "vitest run --project unit --coverage",
     "typecheck": "tsc -b",
-    "clean": "rimraf dist node_modules/.tmp",
+    "clean:dist": "rimraf dist node_modules/.tmp",
     "prepublishOnly": "npm run build",
     "release": "commit-and-tag-version --path . -t v"
   },

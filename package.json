@@ -9,13 +9,15 @@
     "build": "pnpm -r --filter './packages/*' run build",
     "build:playground": "pnpm run build && pnpm -r --filter './playground/*' run build",
     "build:docs": "pnpm --filter ./docs run build",
-    "test": "pnpm -r --filter './packages/*' run test",
-    "test:browser": "pnpm --filter vite-plugin-svg-icons-ng run test:browser",
-    "test:all": "pnpm run test && pnpm run test:browser",
-    "coverage": "pnpm -r --filter './packages/*' run coverage",
-    "clean": "pnpm -r --if-present run clean",
-    "format": "prettier --write .",
-    "lint": "eslint --fix .",
+    "test": "pnpm run test:unit && pnpm run test:e2e",
+    "test:unit": "pnpm -r --filter './packages/*' run test:unit",
+    "test:e2e": "pnpm -r --filter './packages/*' run test:e2e",
+    "test:coverage": "pnpm -r --filter './packages/*' run coverage",
+    "clean:dist": "pnpm -r --if-present run clean",
+    "format": "prettier --write --experimental-cli .",
+    "format:check": "prettier --check --experimental-cli .",
+    "lint": "eslint --cache .",
+    "lint:fix": "eslint --fix --cache .",
     "typecheck": "tsc -b",
     "typecheck:playground": "pnpm -r --filter './playground/*' run typecheck",
     "prepare": "husky"
@@ -63,10 +65,10 @@
   "lint-staged": {
     "*.{js,mjs,cjs,ts,mts,cts}": [
       "eslint --fix",
-      "prettier --write"
+      "prettier --write --experimental-cli"
     ],
     "!(*.js|*.mjs|*.cjs|*.ts|*.mts|*.cts)": [
-      "prettier --write --ignore-unknown"
+      "prettier --write --experimental-cli --ignore-unknown"
     ]
   }
 }

@@ -36,11 +36,8 @@ jobs:
       - name: Run type check
         run: pnpm run typecheck
 
-      - name: Run svg-icon-baker test
-        run: pnpm --filter svg-icon-baker run test
-
-      - name: Run vite-plugin-svg-icons-ng unit test
-        run: pnpm --filter vite-plugin-svg-icons-ng run test:unit
+      - name: Run unit test
+        run: pnpm run test:unit
 
       - name: Run playground build
         run: pnpm run build:playground
@@ -69,8 +66,8 @@ jobs:
       - name: Install dependencies
         run: pnpm ci
 
-      - name: Install Playwright Chromium
-        run: pnpm --filter vite-plugin-svg-icons-ng exec playwright install --with-deps chromium
+      - name: Install playwright chromium
+        run: pnpm --filter vite-plugin-svg-icons-ng exec playwright install --with-deps chromium-headless-shell
 
-      - name: Run vite-plugin-svg-icons-ng browser test
-        run: pnpm --filter vite-plugin-svg-icons-ng run test:browser
+      - name: Run e2e test
+        run: pnpm run test:e2e

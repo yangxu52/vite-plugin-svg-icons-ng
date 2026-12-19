@@ -39,11 +39,10 @@
   "scripts": {
     "dev": "tsdown --watch",
     "build": "tsdown",
-    "test": "pnpm run test:unit",
     "test:unit": "vitest run",
-    "coverage": "vitest run --coverage",
+    "test:coverage": "vitest run --coverage",
     "typecheck": "tsc -b",
-    "clean": "rimraf dist node_modules/.tmp",
+    "clean:dist": "rimraf dist node_modules/.tmp",
     "release": "commit-and-tag-version --path . -t svg-icon-baker@"
   },
   "dependencies": {

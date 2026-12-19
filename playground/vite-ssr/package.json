@@ -10,7 +10,7 @@
     "build:ssr": "vite build --ssr src/entry-server.ts --outDir dist/server --emptyOutDir false",
     "preview": "node server.js --prod",
     "typecheck": "vue-tsc -b",
-    "clean": "rimraf dist node_modules/.tmp"
+    "clean:dist": "rimraf dist node_modules/.tmp"
   },
   "devDependencies": {
     "typescript": "catalog:",
